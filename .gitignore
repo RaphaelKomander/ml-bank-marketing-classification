@@ -1,16 +1,29 @@
 # Python & Virtual Environments
 __pycache__/
 *.py[cod]
+*$py.class
 .venv/
 venv/
+.pytest_cache/
+
+# Jupyter Notebook Checkpoints
 .ipynb_checkpoints/
 
-# Large Data & Binary Artifacts
-data/raw/*.csv
-data/processed/*.parquet
-models/*.joblib
+# Raw & Cached Processed Datasets (keep folder structure via .gitkeep)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
 
-# OS & Editor
+# Serialized Model Binaries (keep lightweight CSV/JSON metrics)
+models/*.joblib
+models/*.pkl
+
+# Temporary Diagnostic & Scratch Files
+print_tree.py
+stdout_*.txt
+
+# OS & IDE Metadata
 .DS_Store
 Thumbs.db
 .vscode/

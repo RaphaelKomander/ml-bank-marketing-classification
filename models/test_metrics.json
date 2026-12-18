@@ -1,0 +1,12 @@
+{
+  "optimal_threshold": 0.47,
+  "test_pr_auc": 0.4481,
+  "test_roc_auc": 0.7857,
+  "test_f1_at_opt_threshold": 0.4154,
+  "test_confusion_matrix": {
+    "TN": 6457,
+    "FP": 1528,
+    "FN": 380,
+    "TP": 678
+  }
+}
